@@ -82,29 +82,29 @@ const days = [
   },
   {
     date: "Thursday, April 23",
-    title: "Move to LIC, Museum Mile, and dinner with friends",
-    subtitle: "A cleaner uptown museum day, then back to Long Island City for dinner.",
+    title: "Move to LIC, Museum Mile, and dinner near Central Park",
+    subtitle: "A cleaner uptown museum day, then stay in Manhattan for dinner near Central Park.",
     budgetRange: "$76–$152",
     budgetItems: [
       "The Met general admission: $30 adult, pay-what-you-wish for some local categories.",
       "Guggenheim general admission: $25 adult.",
       "Transit: about $6–$12.",
       "Daytime food or coffee: about $15–$40.",
-      "Dinner with friends: about $30–$80 if paying your own way."
+      "Dinner in Manhattan near Central Park: about $30–$80 if paying your own way."
     ],
     notes: [
       "Museum Mile is much easier now that New Jersey is out.",
-      "LIC base simplifies the last two nights a lot.",
-      "Central Park works well as a reset between museums."
+      "Staying in Manhattan for dinner makes this day more geographically sane.",
+      "Central Park works well as a reset between museums and dinner."
     ],
     mapLink:
-      "https://www.google.com/maps/dir/?api=1&origin=Long+Island+City+Queens&destination=Long+Island+City+Queens&travelmode=transit&waypoints=The+Metropolitan+Museum+of+Art%7CCentral+Park%7CGuggenheim+Museum",
+      "https://www.google.com/maps/dir/?api=1&origin=Long+Island+City+Queens&destination=Central+Park+South+NYC&travelmode=transit&waypoints=The+Metropolitan+Museum+of+Art%7CCentral+Park%7CGuggenheim+Museum",
     stops: [
       { name: "Long Island City base", lat: 40.7457, lng: -73.9487 },
       { name: "The Met", lat: 40.7794, lng: -73.9632 },
       { name: "Central Park break", lat: 40.7810, lng: -73.9663 },
       { name: "Guggenheim", lat: 40.7830, lng: -73.9590 },
-      { name: "Dinner with friends in LIC", lat: 40.7468, lng: -73.9442 }
+      { name: "Dinner with friends near Central Park", lat: 40.7681, lng: -73.9819 }
     ]
   },
   {
@@ -134,26 +134,26 @@ const days = [
   },
   {
     date: "Saturday, April 25",
-    title: "Midtown and Fifth Avenue half-day, final shopping, departure",
-    subtitle: "Keep this one light. The real job is leaving with enough buffer instead of manufacturing chaos.",
+    title: "Midtown half-day, Long Island lunch with friends, departure",
+    subtitle: "Still a lighter departure day, but now with lunch plans in Long Island before heading out.",
     budgetRange: "$26–$92",
     budgetItems: [
       "Attractions: $0 unless something extra gets added.",
-      "Transit: about $6–$12.",
-      "Food: about $20–$80."
+      "Transit: about $6–$12, potentially more if the Long Island leg is farther out.",
+      "Food: about $20–$80, though lunch could be lower if friends are hosting."
     ],
     notes: [
       "Do not book a late attraction.",
-      "Keep shopping concentrated in one area.",
+      "Keep the morning tight so the Long Island lunch does not turn into a scramble.",
+      "Map uses a placeholder Long Island meetup stop until the exact lunch spot is chosen.",
       "Build in baggage and airport-transfer cushion."
     ],
     mapLink:
-      "https://www.google.com/maps/dir/?api=1&origin=Long+Island+City+Queens&destination=Rockefeller+Center+NYC&travelmode=transit&waypoints=Fifth+Avenue+NYC%7CMidtown+Shopping+District",
+      "https://www.google.com/maps/dir/?api=1&origin=Long+Island+City+Queens&destination=Long+Island+NY&travelmode=transit&waypoints=Midtown+NYC",
     stops: [
       { name: "Long Island City base", lat: 40.7457, lng: -73.9487 },
-      { name: "Midtown / Fifth Avenue", lat: 40.7607, lng: -73.9755 },
-      { name: "Final shopping block", lat: 40.7551, lng: -73.9830 },
-      { name: "Easy late lunch area", lat: 40.7527, lng: -73.9772 }
+      { name: "Midtown quick stop", lat: 40.7607, lng: -73.9755 },
+      { name: "Long Island lunch with friends (exact spot TBD)", lat: 40.7028, lng: -73.7939 }
     ]
   }
 ];
