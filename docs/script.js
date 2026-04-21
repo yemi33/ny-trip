@@ -54,8 +54,8 @@ const days = [
   },
   {
     date: "Wednesday, April 22",
-    title: "Lower Manhattan, West Village, Bleecker, and Manhatta",
-    subtitle: "A downtown to West Village loop, capped by the priciest dinner of the trip.",
+    title: "Lower Manhattan, West Village, Union Square, and Manhatta",
+    subtitle: "A downtown to West Village and Union Square loop, capped by the priciest dinner of the trip.",
     budgetRange: "$146–$200 without alcohol, $221–$295 with pairing",
     budgetItems: [
       "Day attractions are free unless you add a paid deck.",
@@ -66,17 +66,19 @@ const days = [
     ],
     notes: [
       "This is still the most expensive day, especially with wine pairing.",
-      "Carrie’s apartment and Bleecker fit well as a single walkable West Village block.",
+      "Carrie’s apartment, Bleecker, and Union Square make a clean Manhattan wandering stretch.",
+      "Union Square fits naturally here without adding much nonsense transit.",
       "Good to keep the afternoon slower so dinner does not feel rushed."
     ],
     mapLink:
-      "https://www.google.com/maps/dir/?api=1&origin=Oculus+NYC&destination=Manhatta+NYC&travelmode=transit&waypoints=9%2F11+Memorial%7CWall+Street%7C66+Perry+Street+NYC%7CBleecker+Street+NYC",
+      "https://www.google.com/maps/dir/?api=1&origin=Oculus+NYC&destination=Manhatta+NYC&travelmode=transit&waypoints=9%2F11+Memorial%7CWall+Street%7C66+Perry+Street+NYC%7CBleecker+Street+NYC%7CUnion+Square+NYC",
     stops: [
       { name: "Oculus / World Trade Center", lat: 40.7116, lng: -74.0119 },
       { name: "9/11 Memorial exterior", lat: 40.7115, lng: -74.0134 },
       { name: "Wall Street / FiDi", lat: 40.7065, lng: -74.0094 },
       { name: "Carrie’s apartment, West Village", lat: 40.7352, lng: -74.0069 },
       { name: "Bleecker Street", lat: 40.7308, lng: -74.0025 },
+      { name: "Union Square", lat: 40.7359, lng: -73.9911 },
       { name: "Manhatta dinner", lat: 40.7076, lng: -74.0090 }
     ]
   },
