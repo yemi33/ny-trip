@@ -27,7 +27,7 @@ const days = [
   {
     date: "Tuesday, April 21",
     title: "Bathhouse, Williamsburg boutiques, High Line, and Hudson Yards",
-    subtitle: "Start with Bathhouse at 10am, then shop Williamsburg after, before heading into Chelsea and Hudson Yards.",
+    subtitle: "Start from The Tillary, hit Bathhouse at 10am, then shop Williamsburg after before heading into Chelsea and Hudson Yards.",
     budgetRange: "$80–$141 without Edge, $116–$185 with Edge",
     budgetItems: [
       "Bathhouse Williamsburg day pass starts at $39.",
@@ -37,14 +37,16 @@ const days = [
       "Optional Edge adds roughly $36–$44."
     ],
     notes: [
-      "Bathhouse is the first stop now, with a 10am target start.",
+      "The Tillary is the starting point for the day.",
+      "Bathhouse is the first main stop, with a 10am target start.",
       "Boutique shopping comes after Bathhouse instead of before.",
       "Dinner with Divya is still the most location-flexible piece.",
       "The High Line works best northbound into Hudson Yards."
     ],
     mapLink:
-      "https://www.google.com/maps/dir/?api=1&origin=Bathhouse+Williamsburg&destination=Hudson+Yards+NYC&travelmode=transit&waypoints=Williamsburg+Brooklyn%7CHigh+Line+New+York%7CEdge+NYC",
+      "https://www.google.com/maps/dir/?api=1&origin=The+Tillary+Brooklyn&destination=Hudson+Yards+NYC&travelmode=transit&waypoints=Bathhouse+Williamsburg%7CWilliamsburg+Brooklyn%7CHigh+Line+New+York%7CEdge+NYC",
     stops: [
+      { name: "The Tillary", lat: 40.6952, lng: -73.9856 },
       { name: "Bathhouse Williamsburg, 10am", lat: 40.7183, lng: -73.9607 },
       { name: "Williamsburg boutiques", lat: 40.7189, lng: -73.9562 },
       { name: "High Line entry in Chelsea", lat: 40.7479, lng: -74.0049 },
@@ -55,7 +57,7 @@ const days = [
   {
     date: "Wednesday, April 22",
     title: "Lower Manhattan, West Village, Union Square, and Manhatta",
-    subtitle: "A downtown to West Village and Union Square loop, capped by the priciest dinner of the trip.",
+    subtitle: "Start from The Tillary, then do a downtown to West Village and Union Square loop capped by the priciest dinner of the trip.",
     budgetRange: "$146–$200 without alcohol, $221–$295 with pairing",
     budgetItems: [
       "Day attractions are free unless you add a paid deck.",
@@ -65,14 +67,16 @@ const days = [
       "Wine pairing adds $75–$95."
     ],
     notes: [
+      "The Tillary is the starting point for the day.",
       "This is still the most expensive day, especially with wine pairing.",
       "Carrie’s apartment, Bleecker, and Union Square make a clean Manhattan wandering stretch.",
       "Union Square fits naturally here without adding much nonsense transit.",
       "Good to keep the afternoon slower so dinner does not feel rushed."
     ],
     mapLink:
-      "https://www.google.com/maps/dir/?api=1&origin=Oculus+NYC&destination=Manhatta+NYC&travelmode=transit&waypoints=9%2F11+Memorial%7CWall+Street%7C66+Perry+Street+NYC%7CBleecker+Street+NYC%7CUnion+Square+NYC",
+      "https://www.google.com/maps/dir/?api=1&origin=The+Tillary+Brooklyn&destination=Manhatta+NYC&travelmode=transit&waypoints=Oculus+NYC%7C9%2F11+Memorial%7CWall+Street%7C66+Perry+Street+NYC%7CBleecker+Street+NYC%7CUnion+Square+NYC",
     stops: [
+      { name: "The Tillary", lat: 40.6952, lng: -73.9856 },
       { name: "Oculus / World Trade Center", lat: 40.7116, lng: -74.0119 },
       { name: "9/11 Memorial exterior", lat: 40.7115, lng: -74.0134 },
       { name: "Wall Street / FiDi", lat: 40.7065, lng: -74.0094 },
