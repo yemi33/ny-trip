@@ -2,26 +2,26 @@ const days = [
   {
     date: "Monday, April 20",
     title: "SoHo / Nolita, Brooklyn move, and skyline evening",
-    subtitle: "A shopping-heavy start, then an easy Brooklyn waterfront sunset flow.",
+    subtitle: "A shopping-heavy start, then an easy Brooklyn waterfront sunset flow ending with dinner at Time Out Market.",
     budgetRange: "$51–$102",
     budgetItems: [
       "Attractions: $0, Brooklyn Bridge Park is free.",
       "Transit: about $6–$12.",
-      "Food: about $45–$90 depending on dinner style in Williamsburg."
+      "Food: about $45–$90 depending on what you get at Time Out Market."
     ],
     notes: [
       "Best used as a low-ticket, high-wandering day.",
-      "Good sunset sequence: DUMBO or Williamsburg first, then Brooklyn Bridge Park.",
+      "Good sunset sequence: DUMBO first, then Brooklyn Bridge Park, then Time Out Market for dinner.",
       "Shopping is intentionally not counted in the totals."
     ],
     mapLink:
-      "https://www.google.com/maps/dir/?api=1&origin=SoHo+Manhattan&destination=Williamsburg+Brooklyn&travelmode=transit&waypoints=The+Tillary+Brooklyn%7CDUMBO+Brooklyn%7CBrooklyn+Bridge+Park",
+      "https://www.google.com/maps/dir/?api=1&origin=SoHo+Manhattan&destination=Time+Out+Market+New+York&travelmode=transit&waypoints=The+Tillary+Brooklyn%7CDUMBO+Brooklyn%7CBrooklyn+Bridge+Park",
     stops: [
       { name: "SoHo / Nolita boutique browsing", lat: 40.7236, lng: -73.9975 },
       { name: "Brooklyn check-in", lat: 40.6932, lng: -73.9833 },
       { name: "DUMBO waterfront", lat: 40.7033, lng: -73.9881 },
       { name: "Brooklyn Bridge Park", lat: 40.7003, lng: -73.9967 },
-      { name: "Williamsburg dinner", lat: 40.7181, lng: -73.9571 }
+      { name: "Dinner at Time Out Market", lat: 40.7034, lng: -73.9926 }
     ]
   },
   {
