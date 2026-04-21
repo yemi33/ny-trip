@@ -8,6 +8,12 @@
       name="description"
       content="Interactive NYC trip itinerary with daily budgets, route maps, and planning notes."
     />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="preconnect" href="https://unpkg.com" />
     <link
       rel="stylesheet"
@@ -20,12 +26,21 @@
   <body>
     <div class="page-shell">
       <header class="hero">
-        <p class="eyebrow">NYC Trip Planner</p>
+        <div class="hero-topline">
+          <p class="eyebrow">NYC Trip Planner</p>
+          <span class="hero-badge">cute but logistically sound</span>
+        </div>
         <h1>April 20 to 25, 2026</h1>
         <p class="hero-copy">
-          A clean, map-first view of the itinerary, with day-by-day route flow,
-          budget ranges, and quick links to open each route in Google Maps.
+          A map-first, budget-aware version of the itinerary, with route flow,
+          realistic spending ranges, and quick links to open each day in Google Maps.
         </p>
+
+        <div class="vibe-row">
+          <span class="vibe-pill">low-chaos routing</span>
+          <span class="vibe-pill">budget reality check</span>
+          <span class="vibe-pill">main-character city week</span>
+        </div>
 
         <div class="hero-stats" id="hero-stats"></div>
       </header>
