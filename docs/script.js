@@ -26,8 +26,8 @@ const days = [
   },
   {
     date: "Tuesday, April 21",
-    title: "Williamsburg, Bathhouse, High Line, and Hudson Yards",
-    subtitle: "Spa break in the middle, then a Chelsea to Hudson Yards run with an optional Edge stop.",
+    title: "Bathhouse, Williamsburg boutiques, High Line, and Hudson Yards",
+    subtitle: "Start with Bathhouse at 10am, then shop Williamsburg after, before heading into Chelsea and Hudson Yards.",
     budgetRange: "$80–$141 without Edge, $116–$185 with Edge",
     budgetItems: [
       "Bathhouse Williamsburg day pass starts at $39.",
@@ -37,16 +37,16 @@ const days = [
       "Optional Edge adds roughly $36–$44."
     ],
     notes: [
-      "This day gets expensive fast if Edge is added late.",
+      "Bathhouse is the first stop now, with a 10am target start.",
+      "Boutique shopping comes after Bathhouse instead of before.",
       "Dinner with Divya is still the most location-flexible piece.",
       "The High Line works best northbound into Hudson Yards."
     ],
     mapLink:
-      "https://www.google.com/maps/dir/?api=1&origin=Williamsburg+Brooklyn&destination=Hudson+Yards+NYC&travelmode=transit&waypoints=Bathhouse+Williamsburg%7CHigh+Line+New+York%7CEdge+NYC",
+      "https://www.google.com/maps/dir/?api=1&origin=Bathhouse+Williamsburg&destination=Hudson+Yards+NYC&travelmode=transit&waypoints=Williamsburg+Brooklyn%7CHigh+Line+New+York%7CEdge+NYC",
     stops: [
-      { name: "Williamsburg breakfast", lat: 40.7177, lng: -73.9576 },
+      { name: "Bathhouse Williamsburg, 10am", lat: 40.7183, lng: -73.9607 },
       { name: "Williamsburg boutiques", lat: 40.7189, lng: -73.9562 },
-      { name: "Bathhouse Williamsburg", lat: 40.7183, lng: -73.9607 },
       { name: "High Line entry in Chelsea", lat: 40.7479, lng: -74.0049 },
       { name: "Hudson Yards", lat: 40.7539, lng: -74.0018 },
       { name: "Optional Edge", lat: 40.7530, lng: -74.0007 }
