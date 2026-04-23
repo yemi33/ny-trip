@@ -88,8 +88,8 @@ const days = [
   },
   {
     date: "Thursday, April 23",
-    title: "Move to LIC, Museum Mile, MoMA, and dinner near Central Park",
-    subtitle: "This is the move-to-Long-Island-City day, with bag drop or check-in first, then The Met, Guggenheim, MoMA, and dinner in Manhattan near Central Park.",
+    title: "Move to LIC, Museum Mile, MoMA, and dinner with friends in LIC",
+    subtitle: "This is the move-to-Long-Island-City day, with bag drop or check-in first, then The Met, Guggenheim, MoMA, and likely dinner with friends back in LIC.",
     budgetRange: "$106–$182",
     budgetItems: [
       "The Met general admission: $30 adult, pay-what-you-wish for some local categories.",
@@ -97,17 +97,17 @@ const days = [
       "MoMA general admission: about $30 adult.",
       "Transit: about $8–$14 once the move-to-LIC leg is included.",
       "Daytime food or coffee: about $15–$40.",
-      "Dinner in Manhattan near Central Park: about $30–$80 if paying your own way."
+      "Dinner with friends in LIC: about $30–$80 if paying your own way, though it could be lower if friends are hosting."
     ],
     notes: [
       "Start by checking out from The Tillary and moving bags to Long Island City to stay with friends.",
       "Museum Mile is much easier once the move is handled early.",
       "Adding MoMA makes this a bigger art day, but it still fits geographically better than a random cross-city detour.",
-      "Staying in Manhattan for dinner keeps the back half cleaner.",
-      "Central Park works well as a reset between museums and dinner."
+      "Current likely plan is dinner with friends back in LIC after the museum run.",
+      "Central Park still works well as a reset point between museums."
     ],
     mapLink:
-      "https://www.google.com/maps/dir/?api=1&origin=The+Tillary+Brooklyn&destination=Central+Park+South+NYC&travelmode=transit&waypoints=Long+Island+City+Queens%7CThe+Metropolitan+Museum+of+Art%7CCentral+Park%7CGuggenheim+Museum%7CMuseum+of+Modern+Art+NYC",
+      "https://www.google.com/maps/dir/?api=1&origin=The+Tillary+Brooklyn&destination=Long+Island+City+Queens&travelmode=transit&waypoints=Long+Island+City+Queens%7CThe+Metropolitan+Museum+of+Art%7CCentral+Park%7CGuggenheim+Museum%7CMuseum+of+Modern+Art+NYC",
     stops: [
       { name: "Check out from The Tillary", lat: 40.6952, lng: -73.9856 },
       { name: "Drop bags in Long Island City with friends", lat: 40.7457, lng: -73.9487 },
@@ -115,7 +115,7 @@ const days = [
       { name: "Central Park break", lat: 40.7810, lng: -73.9663 },
       { name: "Guggenheim", lat: 40.7830, lng: -73.9590 },
       { name: "MoMA", lat: 40.7614, lng: -73.9776 },
-      { name: "Dinner with friends near Central Park", lat: 40.7681, lng: -73.9819 }
+      { name: "Likely dinner with friends in LIC", lat: 40.7457, lng: -73.9487 }
     ]
   },
   {
