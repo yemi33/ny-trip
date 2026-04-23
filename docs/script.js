@@ -104,15 +104,15 @@ const days = [
       "Museum Mile is much easier once the move is handled early.",
       "Adding MoMA makes this a bigger art day, but it still fits geographically better than a random cross-city detour.",
       "Current likely plan is dinner with friends back in LIC after the museum run.",
-      "Central Park still works well as a reset point between museums."
+      "Use the park break as a breather between the uptown museums and MoMA."
     ],
     mapLink:
-      "https://www.google.com/maps/dir/?api=1&origin=The+Tillary+Brooklyn&destination=Long+Island+City+Queens&travelmode=transit&waypoints=Long+Island+City+Queens%7CThe+Metropolitan+Museum+of+Art%7CCentral+Park%7CGuggenheim+Museum%7CMuseum+of+Modern+Art+NYC",
+      "https://www.google.com/maps/dir/?api=1&origin=The+Tillary+Brooklyn&destination=Long+Island+City+Queens&travelmode=transit&waypoints=Long+Island+City+Queens%7CThe+Metropolitan+Museum+of+Art%7CUpper+East+Side+NYC%7CGuggenheim+Museum%7CMuseum+of+Modern+Art+NYC",
     stops: [
       { name: "Check out from The Tillary", lat: 40.6952, lng: -73.9856 },
       { name: "Drop bags in Long Island City with friends", lat: 40.7457, lng: -73.9487 },
       { name: "The Met", lat: 40.7794, lng: -73.9632 },
-      { name: "Central Park break", lat: 40.7810, lng: -73.9663 },
+      { name: "Upper East Side break", lat: 40.7810, lng: -73.9663 },
       { name: "Guggenheim", lat: 40.7830, lng: -73.9590 },
       { name: "MoMA", lat: 40.7614, lng: -73.9776 },
       { name: "Likely dinner with friends in LIC", lat: 40.7457, lng: -73.9487 }
