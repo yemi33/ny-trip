@@ -178,6 +178,8 @@ const summaryStats = [
 
 const heroStatsEl = document.getElementById("hero-stats");
 const daysEl = document.getElementById("days");
+const dayTabsEl = document.getElementById("day-tabs");
+const maps = [];
 
 heroStatsEl.innerHTML = summaryStats
   .map(
@@ -191,57 +193,111 @@ heroStatsEl.innerHTML = summaryStats
   .join("");
 
 days.forEach((day, index) => {
-  const card = document.createElement("article");
-  card.className = "day-card";
-
+  const panelId = `day-panel-${index}`;
+  const tabId = `day-tab-${index}`;
   const mapId = `map-${index}`;
+  const shortLabel = day.date.split(",")[0];
 
-  card.innerHTML = `
-    <div class="day-header">
-      <div class="day-title-wrap">
-        <p class="day-date">${day.date}</p>
-        <h3>${day.title}</h3>
-        <p class="day-subtitle">${day.subtitle}</p>
-      </div>
-      <div class="day-cost">${day.budgetRange}</div>
-    </div>
+  const tab = document.createElement("button");
+  tab.type = "button";
+  tab.id = tabId;
+  tab.className = "day-tab";
+  tab.setAttribute("role", "tab");
+  tab.setAttribute("aria-controls", panelId);
+  tab.setAttribute("aria-selected", index === 0 ? "true" : "false");
+  tab.innerHTML = `
+    <span class="day-tab-date">${shortLabel}</span>
+    <span class="day-tab-title">${day.title}</span>
+  `;
+  tab.addEventListener("click", () => activateDay(index));
+  dayTabsEl.appendChild(tab);
 
-    <div class="day-body">
-      <div class="detail-grid">
-        <section class="route-list">
-          <p class="muted-label">Route order</p>
-          <ol>
-            ${day.stops.map((stop) => `<li><strong>${stop.name}</strong></li>`).join("")}
-          </ol>
-          <div class="link-row">
-            <a class="link-chip primary" href="${day.mapLink}" target="_blank" rel="noreferrer">Open route in Google Maps</a>
-          </div>
-        </section>
+  const panel = document.createElement("section");
+  panel.id = panelId;
+  panel.className = `day-panel${index === 0 ? " is-active" : ""}`;
+  panel.setAttribute("role", "tabpanel");
+  panel.setAttribute("aria-labelledby", tabId);
+  panel.hidden = index !== 0;
 
-        <section class="budget-box">
-          <p class="muted-label">Budget notes</p>
-          <ul>
-            ${day.budgetItems.map((item) => `<li>${item}</li>`).join("")}
-          </ul>
-        </section>
-
-        <section class="notes-box">
-          <p class="muted-label">Planning notes</p>
-          <ul>
-            ${day.notes.map((note) => `<li>${note}</li>`).join("")}
-          </ul>
-        </section>
+  panel.innerHTML = `
+    <article class="day-card">
+      <div class="day-header">
+        <div class="day-title-wrap">
+          <p class="day-date">${day.date}</p>
+          <h3>${day.title}</h3>
+          <p class="day-subtitle">${day.subtitle}</p>
+        </div>
+        <div class="day-cost">${day.budgetRange}</div>
       </div>
 
-      <div>
-        <div id="${mapId}" class="map" aria-label="Map for ${day.date}"></div>
+      <div class="day-body">
+        <div class="detail-grid">
+          <section class="route-list">
+            <p class="muted-label">Route order</p>
+            <ol>
+              ${day.stops.map((stop) => `<li><strong>${stop.name}</strong></li>`).join("")}
+            </ol>
+            <div class="link-row">
+              <a class="link-chip primary" href="${day.mapLink}" target="_blank" rel="noreferrer">Open route in Google Maps</a>
+            </div>
+          </section>
+
+          <section class="budget-box">
+            <p class="muted-label">Budget notes</p>
+            <ul>
+              ${day.budgetItems.map((item) => `<li>${item}</li>`).join("")}
+            </ul>
+          </section>
+
+          <section class="notes-box">
+            <p class="muted-label">Planning notes</p>
+            <ul>
+              ${day.notes.map((note) => `<li>${note}</li>`).join("")}
+            </ul>
+          </section>
+        </div>
+
+        <div>
+          <div id="${mapId}" class="map" aria-label="Map for ${day.date}"></div>
+        </div>
       </div>
-    </div>
+    </article>
   `;
 
-  daysEl.appendChild(card);
-  renderMap(mapId, day.stops, index);
+  daysEl.appendChild(panel);
+  maps[index] = renderMap(mapId, day.stops, index);
 });
+
+function activateDay(activeIndex) {
+  const tabs = dayTabsEl.querySelectorAll(".day-tab");
+  const panels = daysEl.querySelectorAll(".day-panel");
+
+  tabs.forEach((tab, index) => {
+    const isActive = index === activeIndex;
+    tab.classList.toggle("is-active", isActive);
+    tab.setAttribute("aria-selected", String(isActive));
+    tab.tabIndex = isActive ? 0 : -1;
+  });
+
+  panels.forEach((panel, index) => {
+    const isActive = index === activeIndex;
+    panel.classList.toggle("is-active", isActive);
+    panel.hidden = !isActive;
+  });
+
+  requestAnimationFrame(() => {
+    const map = maps[activeIndex];
+    if (map) {
+      map.invalidateSize();
+      const bounds = map.__dayBounds;
+      if (bounds) {
+        map.fitBounds(bounds, { padding: [30, 30] });
+      }
+    }
+  });
+}
+
+activateDay(0);
 
 function renderMap(id, stops, seed) {
   const map = L.map(id, {
@@ -275,7 +331,11 @@ function renderMap(id, stops, seed) {
     marker.bindPopup(`<strong>${idx + 1}. ${stop.name}</strong>`);
   });
 
-  map.fitBounds(polyline.getBounds(), {
+  const bounds = polyline.getBounds();
+  map.__dayBounds = bounds;
+  map.fitBounds(bounds, {
     padding: [30, 30]
   });
+
+  return map;
 }
