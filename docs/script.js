@@ -89,26 +89,28 @@ const days = [
   {
     date: "Thursday, April 23",
     title: "Move to LIC, Museum Mile, MoMA, and dinner near Central Park",
-    subtitle: "A fuller museum day, with The Met, Guggenheim, and MoMA before dinner in Manhattan near Central Park.",
+    subtitle: "This is the move-to-Long-Island-City day, with bag drop or check-in first, then The Met, Guggenheim, MoMA, and dinner in Manhattan near Central Park.",
     budgetRange: "$106–$182",
     budgetItems: [
       "The Met general admission: $30 adult, pay-what-you-wish for some local categories.",
       "Guggenheim general admission: $25 adult.",
       "MoMA general admission: about $30 adult.",
-      "Transit: about $6–$12.",
+      "Transit: about $8–$14 once the move-to-LIC leg is included.",
       "Daytime food or coffee: about $15–$40.",
       "Dinner in Manhattan near Central Park: about $30–$80 if paying your own way."
     ],
     notes: [
-      "Museum Mile is much easier now that New Jersey is out.",
+      "Start by checking out from The Tillary and moving bags to Long Island City to stay with friends.",
+      "Museum Mile is much easier once the move is handled early.",
       "Adding MoMA makes this a bigger art day, but it still fits geographically better than a random cross-city detour.",
       "Staying in Manhattan for dinner keeps the back half cleaner.",
       "Central Park works well as a reset between museums and dinner."
     ],
     mapLink:
-      "https://www.google.com/maps/dir/?api=1&origin=Long+Island+City+Queens&destination=Central+Park+South+NYC&travelmode=transit&waypoints=The+Metropolitan+Museum+of+Art%7CCentral+Park%7CGuggenheim+Museum%7CMuseum+of+Modern+Art+NYC",
+      "https://www.google.com/maps/dir/?api=1&origin=The+Tillary+Brooklyn&destination=Central+Park+South+NYC&travelmode=transit&waypoints=Long+Island+City+Queens%7CThe+Metropolitan+Museum+of+Art%7CCentral+Park%7CGuggenheim+Museum%7CMuseum+of+Modern+Art+NYC",
     stops: [
-      { name: "Long Island City base", lat: 40.7457, lng: -73.9487 },
+      { name: "Check out from The Tillary", lat: 40.6952, lng: -73.9856 },
+      { name: "Drop bags in Long Island City with friends", lat: 40.7457, lng: -73.9487 },
       { name: "The Met", lat: 40.7794, lng: -73.9632 },
       { name: "Central Park break", lat: 40.7810, lng: -73.9663 },
       { name: "Guggenheim", lat: 40.7830, lng: -73.9590 },
